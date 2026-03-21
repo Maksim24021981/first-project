@@ -23,4 +23,5 @@ Thumbs.db  # Windows
 .DS_Store  # macOS
 
 # Файлы
+temp_data
 tmp_data
